@@ -1,0 +1,11 @@
+schema_version: "1"
+id: 01M8YH8J08TVZDKE4C3G9CF2KT
+objective: "Beta client relies on the alpha-api contract"
+lane: standard
+affected_surfaces:
+  - "services/beta/README.md"
+  - "services/beta/client.py"
+  - ".ingol/work-items/01M8YH8J08TVZDKE4C3G9CF2KT/**"
+acceptance:
+  - id: AC01
+    description: "The change does what the title says and the project's automatic checks pass."
