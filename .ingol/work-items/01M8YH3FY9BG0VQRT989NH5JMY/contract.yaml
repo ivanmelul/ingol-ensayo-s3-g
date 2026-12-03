@@ -1,0 +1,10 @@
+schema_version: "1"
+id: 01M8YH3FY9BG0VQRT989NH5JMY
+objective: "Beta edits alpha README (should be stopped)"
+lane: standard
+affected_surfaces:
+  - "services/alpha/README.md"
+  - ".ingol/work-items/01M8YH3FY9BG0VQRT989NH5JMY/**"
+acceptance:
+  - id: AC01
+    description: "The change does what the title says and the project's automatic checks pass."
